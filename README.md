@@ -1,16 +1,26 @@
-## Hi there 👋
+# Opa! Sou João Marcelo 👋
 
-<!--
-**JoaoMarceloXL/JoaoMarceloXL** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Desenvolvedor Backend em formação
 
-Here are some ideas to get you started:
+Sou estudante de programação com foco em desenvolvimento Backend utilizando Python. Atualmente, estou aprimorando meus conhecimentos através de projetos práticos e estudando tecnologias para desenvolver APIs e aplicações.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Tecnologias e ferramentas
+
+- Python
+- FastAPI
+- SQLAlchemy
+- SQLite
+- Git e GitHub
+
+### 📚 Atualmente estudando
+
+- Desenvolvimento de APIs REST
+- Operações CRUD
+- Modelagem e integração com bancos de dados
+- Validação de dados com Pydantic
+- Boas práticas de desenvolvimento Backend
+
+### 🎯 Objetivo profissional
+
+Busco minha primeira oportunidade como Desenvolvedor Backend Python Júnior, onde possa aplicar meus conhecimentos, contribuir com projetos e continuar evoluindo profissionalmente.
+
